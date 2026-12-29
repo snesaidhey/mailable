@@ -1,0 +1,20 @@
+{
+  "groups": {
+    "main": "Main",
+    "other": "Other"
+  },
+  "families": {
+    "your-family": { "name": "Your product family", "group": "main" }
+  },
+  "products": {
+    "your-product-code": { "name": "Your product name", "family": "your-family" }
+  },
+  "verticals": {
+    "Your vertical": ["your keyword", "your other keyword"]
+  },
+  "lead_sources": ["Your lead source"],
+  "resellers": [
+    { "name": "Your reseller", "domain": "reseller.example" }
+  ],
+  "shared_mailboxes": ["shared-mailbox.example"]
+}

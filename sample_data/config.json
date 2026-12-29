@@ -1,0 +1,49 @@
+{
+  "note": "Built for UK campaigns at a cybersecurity software company. Every company, person, product and deal here is made up.",
+  "today": "2026-12-29",
+  "groups": {
+    "security": "Security",
+    "it": "IT"
+  },
+  "families": {
+    "identity": { "name": "Identity", "group": "security" },
+    "logs": { "name": "Logs", "group": "security" },
+    "service-desk": { "name": "Service desk", "group": "it" },
+    "devices": { "name": "Devices", "group": "it" },
+    "network": { "name": "Network", "group": "it" },
+    "admin-access": { "name": "Admin access", "group": "it" }
+  },
+  "products": {
+    "user-management": { "name": "User Management", "family": "identity" },
+    "change-auditing": { "name": "Change Auditing", "family": "identity" },
+    "password-reset": { "name": "Password Reset", "family": "identity" },
+    "service-desk": { "name": "Service Desk", "family": "service-desk" },
+    "device-management": { "name": "Device Management", "family": "devices" },
+    "network-monitoring": { "name": "Network Monitoring", "family": "network" },
+    "password-vault": { "name": "Password Vault", "family": "admin-access" },
+    "admin-access": { "name": "Admin Access", "family": "admin-access" },
+    "log-suite": { "name": "Log Suite", "family": "logs" },
+    "identity-suite": { "name": "Identity Suite", "family": "identity" },
+    "account-backup": { "name": "Account Backup", "family": "identity" },
+    "cloud-admin": { "name": "Cloud Admin", "family": "identity" },
+    "email-reports": { "name": "Email Reports", "family": "identity" },
+    "file-sharing-admin": { "name": "File Sharing Admin", "family": "identity" },
+    "log-collector": { "name": "Log Collector", "family": "logs" },
+    "file-security": { "name": "File Security", "family": "logs" }
+  },
+  "verticals": {
+    "Education": ["educat", "school", "universit", "college", "academy", "student"],
+    "Finance": ["bank", "financ", "insur", "investment", "investor", "wealth", "credit union", "mortgage", "building societ", "pension"],
+    "Healthcare": ["health", "hospital", "medical", "pharmac", "clinic", "nhs", "dental", "care home", "nursing"]
+  },
+  "lead_sources": ["Data Team", "Contact database"],
+  "resellers": [
+    { "name": "Hartwick IT", "domain": "hartwick-it.example" },
+    { "name": "Brackenfold Systems", "domain": "brackenfold.example" },
+    { "name": "Tarnmoor", "domain": "tarnmoor.example" },
+    { "name": "Oakenshade Networks", "domain": "oakenshade.example" },
+    { "name": "Copperlane" },
+    { "name": "Fennick & Vale" }
+  ],
+  "shared_mailboxes": ["freemail.example", "nhsmail.example"]
+}

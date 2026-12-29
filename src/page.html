@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mailable</title>
+<style>
+/*__CSS__*/
+</style></head><body><div class="wrap">
+<h1>Mailable</h1>
+<p class="lead">Who you can email for a campaign, and who you can't.</p>
+<div class="ctx" id="ctx"></div>
+<div class="note" id="note" hidden></div>
+<div class="tabs">
+  <button id="tabDesign" class="tab on">Plan a campaign</button>
+  <button id="tabExplore" class="tab">All companies</button>
+</div>
+<div id="designer">
+  <div class="bar">
+    <select id="cPreset"><option value="">Start from scratch</option></select>
+    <button id="cReset">Clear</button>
+    <button id="dsupp">Add a do-not-contact list</button>
+    <input type="file" id="dsuppfile" accept=".csv,.txt" multiple style="display:none">
+    <span id="dnote" class="sub" style="align-self:center;padding-left:8px"></span>
+  </div>
+  <div class="dwrap">
+    <div class="dcomp">
+      <div class="cgroup">Owns</div>
+      <select id="cOwnsAdd"></select>
+      <div id="cOwnsChips" class="chips"></div>
+
+      <div class="cgroup">Does not own</div>
+      <select id="cLacksAdd"></select>
+      <div id="cLacksChips" class="chips"></div>
+      <div id="cGaps"></div>
+
+      <div class="cgroup">Narrow to</div>
+      <div class="cg2">
+        <select id="cVert"></select>
+        <select id="cRel"></select>
+        <select id="cEng"></select>
+        <select id="cInterest"></select>
+        <select id="cReseller"></select>
+        <select id="cCount"></select>
+      </div>
+      <div class="gapt" style="margin-top:7px">Relationship is revenue on record. Owns is products on record. The two can disagree.</div>
+
+      <div class="cgroup">Timing</div>
+      <label class="dl">Skip if contacted in last
+        <select id="dhot"><option value="1">1 month</option><option value="2" selected>2 months</option><option value="3">3 months</option><option value="0">no limit</option></select></label>
+      <label class="dl" style="margin-top:6px">Skip if quiet for over
+        <select id="dfossil"><option value="12">1 year</option><option value="18" selected>18 months</option><option value="24">2 years</option><option value="999">no limit</option></select></label>
+    </div>
+    <div id="dpanel" class="dpanel"></div>
+  </div>
+</div>
+<div id="explore" hidden>
+<div class="seg-wrap" id="sum"></div>
+<div class="bar">
+  <span class="grain"><button id="gCo" class="on">By company</button><button id="gCt">By contact</button></span>
+  <input type="search" id="q" placeholder="Search everything">
+  <button id="imp" class="pri">Import CSV</button>
+  <button id="csv">Download CSV</button>
+  <button id="clr">Clear filters</button>
+  <input type="file" id="file" accept=".csv,.tsv,text/csv" style="display:none">
+  <span id="cnt"></span>
+  <span class="sub">uploads need an Email column</span>
+</div>
+<div class="tblwrap"><table id="t"><thead><tr id="hd"></tr><tr id="hf" class="frow"></tr></thead><tbody id="tb2"></tbody></table></div>
+</div>
+<p class="sign"><a href="https://github.com/snehow">/*__SIGN__*/</a></p>
+</div>
+<div id="srcdlg" class="dlg" hidden>
+  <div>
+    <div style="font-size:15px;font-weight:600;margin-bottom:4px">Lead source</div>
+    <div class="sub" style="margin-bottom:14px">Applies to every row in this file.</div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <button id="srcOwn" class="pri" hidden>Use the Source column in this file</button>
+      <div id="srcList" style="display:contents"></div>
+      <button id="srcNewBtn">Add new</button>
+      <input id="srcNewName" placeholder="Source name" hidden>
+    </div>
+    <label class="dl" style="margin-top:14px">Vertical for new accounts <select id="srcVert"></select></label>
+    <div style="display:flex;gap:8px;margin-top:16px;justify-content:flex-end">
+      <button id="srcCancel" style="width:auto">Cancel</button>
+      <button id="srcOk" class="pri" style="width:auto" hidden>Add</button>
+    </div>
+  </div>
+</div>
+<script>/*__PIPELINE__*/</script>
+<script>/*__DESIGNER__*/</script>
+<script>
+const BAKED=/*__DATA__*/null;
+/*__PAGE__*/
+</script></body></html>

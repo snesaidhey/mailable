@@ -1,0 +1,68 @@
+Record Id,Company Name,Country,City,Industry Type,Group Industry Name,Lead Profile,Type_of_user,Product,Active Products,Purchased Components,Lead Status,Demo Status,Quote Sent Date,Purchased Date,Lost Date,Last Followup Date,Fwd to Sales/Reseller,Sales/Reseller Name,Created Time,Demo Date,Quote Value(USD),Total Revenue,Existing Security Revenue,Existing IT Revenue,Lead Source,Task Owner,Description1,Email
+demo_000309,Greyfallow Dental,United Kingdom,Belfast,Hospitals & Healthcare,Healthcare,,Cross Sell,user-management,service-desk;device-management;password-vault;account-backup,,Warm,Not Requested,24/06/2025,,,26/12/2026,false,,26/12/2024 10:15 AM,,1955.1,,9901.27,1152.56,Chat,Juno Farrowdale,"31 Dec 2024 - Left voicemail
+Jan 26 2025 - Teams meeting with their infrastructure lead
+14/03/2025 - Sent follow up email
+Jun 24 2025 - Demo completed, good questions on reporting
+26 Dec 2026 - Replied to the last mail, wants a call",dev.oddsworthy@greyfallow-dental.example
+demo_000045,Wrenhollow College,United Kingdom,York,Higher Education,,,Cross Sell,log-collector,user-management;device-management;cloud-admin;log-collector,,Warm,Completed,,,,26/12/2026,false,,13/04/2026 10:15 AM,21/08/2026 11:00 AM,,,6226.23,3513.57,Get Quote,Tess Hawkmoor,"18 Apr 2026 - Demo completed, good questions on reporting
+22/04/2026 - Sent pricing and quote
+06 Jul 2026 - Sent follow up email
+Aug 21 2026 - Left voicemail
+26 Dec 2026 - Replied to the last mail, wants a call",aisha.grimboldby@wrenhollow-college.example
+demo_000077,Windlemere Sixth Form,United Kingdom,Belfast,Higher Education,Education,,Cross Sell,change-auditing,identity-suite;cloud-admin,,Warm,Not Requested,10/04/2026,,,26/12/2026,false,,22/10/2025 10:15 AM,,7989.3,,10782.97,,Demo Request,Milo Underbeck,"Oct 27 2025 - Mail sent with the audit checklist
+28/11/2025 - Teams meeting with their infrastructure lead
+16 Jan 2026 - Left voicemail
+03 Feb 2026 - No answer on the phone
+10 Apr 2026 - Demo completed, good questions on reporting
+26 Dec 2026 - Replied to the last mail, wants a call",rhys.quenbury@windlemere-sixth-form.example
+demo_000181,Windlemere Pensions,United Kingdom,Norwich,Financial Services,Finance,,Cross Sell,log-collector,account-backup;cloud-admin,,Warm,Not Requested,,,,26/12/2026,true,Fennick & Vale,17/02/2026 10:15 AM,,,,8391.74,,Chat,Milo Underbeck,"22 Feb 2026 - Spoke on a call, asked for a comparison sheet
+10/03/2026 - Demo completed, good questions on reporting
+14 Mar 2026 - Spoke on a call, asked for a comparison sheet
+18 Jun 2026 - Left voicemail
+Jun 29 2026 - Sent follow up email
+26 Dec 2026 - Replied to the last mail, wants a call",bronwen.oddsworthy@windlemere-pensions.example
+demo_000089,Aldenmere Sixth Form,United Kingdom,York,Higher Education,Education,,Cross Sell,log-suite,change-auditing,,Warm,Not Requested,,,,26/12/2026,false,Juno,22/06/2025 10:15 AM,,,,10047.36,,Demo Request,Milo Underbeck,"27 Jun 2025 - Demo completed, good questions on reporting
+20/09/2025 - Mail sent with the audit checklist
+25/09/2025 - Email bounced from old contact, updated record
+10/03/2026 - Budget review under way, follow up later
+26 Dec 2026 - Replied to the last mail, wants a call",naomi.mossgrave@aldenmere-sixth-form.example
+demo_000217,Northmere Credit Union,United Kingdom,Leeds,Financial Services,Finance,,Cross Sell,log-suite,change-auditing;service-desk,,Warm,Not Requested,,,,26/12/2026,true,Tarnmoor,20/05/2026 10:15 AM,,,,9375.4,1931.96,Get Quote,Juno Farrowdale,"25 May 2026 - Sent follow up email
+09 Aug 2026 - Left voicemail
+24 Nov 2026 - Spoke on a call, asked for a comparison sheet
+26 Dec 2026 - Replied to the last mail, wants a call",rowan.silverthwaite@northmere-credit-union.example
+demo_000327,Thistlemoor Hospital Group,United Kingdom,Glasgow,Hospitals & Healthcare,Healthcare,,Cross Sell,account-backup,user-management;change-auditing;service-desk;identity-suite,,Warm,Not Requested,18/11/2026,,,26/12/2026,false,,31/05/2026 10:15 AM,,5738.77,,7603.84,10532.36,Email,Milo Underbeck,"05/06/2026 - Spoke on a call, asked for a comparison sheet
+18 Nov 2026 - Teams meeting with their infrastructure lead
+26 Dec 2026 - Replied to the last mail, wants a call",fatima.thornquist@thistlemoor-hospital-group.example
+demo_000265,MOSSWATER BUILDING SOCIETY,United Kingdom,York,Financial Services,Finance,,Cross Sell,change-auditing,change-auditing;log-collector,,Warm,Not Requested,22/12/2025,,,26/12/2026,false,,05/06/2025 10:15 AM,,7419.69,,3890.65,,Chat,Juno Farrowdale,"Jun 10 2025 - Sent follow up email
+15/07/2025 - Mail sent with the audit checklist
+Oct 16 2025 - Spoke on a call, asked for a comparison sheet
+29 Oct 2025 - Demo completed, good questions on reporting
+Dec 22 2025 - Teams meeting with their infrastructure lead
+26 Dec 2026 - Replied to the last mail, wants a call",rowan.marchbrook@mosswater-building-society.example
+demo_000523,Thistlemoor Media,United Kingdom,York,Others,Others,,Cross Sell,account-backup,account-backup;log-collector,,Warm,Not Requested,,,,26/12/2026,false,,09/06/2025 10:15 AM,,,,7084.91,,Download,Tess Hawkmoor,"14 Jun 2025 - Teams meeting with their infrastructure lead
+Jul 17 2025 - Demo completed, good questions on reporting
+02 Oct 2025 - Teams meeting with their infrastructure lead
+Jan 20 2026 - Demo completed, good questions on reporting
+Feb 27 2026 - Teams meeting with their infrastructure lead
+26 Dec 2026 - Replied to the last mail, wants a call",zara.brindlow@thistlemoor-media.example
+demo_000216,WINDLEMERE BANK,United Kingdom,Cardiff,Financial Services,Finance,,Cross Sell,identity-suite,user-management,,Warm,Not Requested,,,,26/12/2026,false,,28/12/2025 10:15 AM,,,,8368.04,,Chat,Tess Hawkmoor,"02 Jan 2026 - Asked to be contacted next quarter
+26 Dec 2026 - Replied to the last mail, wants a call",nadia.thornquist@windlemere-bank.example
+demo_000505,WINDLEMERE BOROUGH COUNCIL,United Kingdom,Manchester,Others,Others,,Cross Sell,password-reset,password-vault,,Warm,Not Requested,,,,26/12/2026,false,,15/12/2024 10:15 AM,,,,,6562.86,Download,Milo Underbeck,"Dec 20 2024 - No answer on the phone
+07/02/2025 - Asked to be contacted next quarter
+27 Apr 2025 - Left voicemail
+30/06/2025 - Sent pricing and quote
+11 Jul 2025 - Budget review under way, follow up later
+Aug 27 2025 - Mail sent with the audit checklist
+26 Dec 2026 - Replied to the last mail, wants a call",kieran.lintwhistle@windlemere-borough-council.example
+demo_000310,Goldenhythe Care Homes,United Kingdom,Derby,Hospitals & Healthcare,Healthcare,,New,log-suite,,,Warm,Completed,,,,26/12/2026,false,,01/06/2025 10:15 AM,02/09/2025 11:00 AM,,,,,Webinar,Tess Hawkmoor,"06/06/2025 - Sent pricing and quote
+15 Aug 2025 - Sent pricing and quote
+02/09/2025 - Demo completed, good questions on reporting
+26 Dec 2026 - Replied to the last mail, wants a call",fergus.silverthwaite@goldenhythe-care-homes.example
+demo_000376,Thistlemoor Clinics,United Kingdom,Derby,Hospitals & Healthcare,Healthcare,,Cross Sell,user-management,change-auditing;service-desk;account-backup,,Warm,Scheduled,14/09/2026,,,26/12/2026,false,,04/04/2026 10:15 AM,,2311.26,,1523.64,3946.48,Chat,Tess Hawkmoor,"09 Apr 2026 - Demo completed, good questions on reporting
+18/05/2026 - Email bounced from old contact, updated record
+11/06/2026 - Left voicemail
+Sep 14 2026 - Asked to be contacted next quarter
+26 Dec 2026 - Replied to the last mail, wants a call",kofi.ravenshaugh@thistlemoor-clinics.example
+demo_000277,Mosswater Hospital Group,United Kingdom,Norwich,Hospitals & Healthcare,Healthcare,,Cross Sell,change-auditing,change-auditing,,Warm,Not Requested,,,,26/12/2026,false,,20/12/2025 10:15 AM,,,,4408.02,,Download,Milo Underbeck,"Dec 25 2025 - Mail sent with the audit checklist
+20 May 2026 - Sent pricing and quote
+26 Dec 2026 - Replied to the last mail, wants a call",
