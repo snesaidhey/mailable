@@ -1,4 +1,4 @@
-<a href="https://snehow.github.io/mailable/"><picture>
+<a href="https://snesaidhey.github.io/mailable/"><picture>
 <source media="(prefers-color-scheme: light)" srcset="docs/banner-light.svg">
 <img src="docs/banner-dark.svg" alt="Mailable. Who you can email for a campaign, and who you can't. Addressed envelopes move along a sorting line and each one is stamped. The ones you can email are postmarked and go up. The rest carry on below, stamped with the reason.">
 </picture></a>
@@ -7,9 +7,9 @@ Mailable works out who you can email for a campaign. Give it your CRM exports, l
 
 It's for running several campaigns at once to the same people. Each one needs the same check for who has unsubscribed, who just bought and who a colleague is already talking to, and doing that by hand is slow.
 
-**[Open the demo](https://snehow.github.io/mailable/)**. The companies, people, products and deals in it are made up.
+**[Open the demo](https://snesaidhey.github.io/mailable/)**. The companies, people, products and deals in it are made up.
 
-<a href="https://snehow.github.io/mailable/"><picture>
+<a href="https://snesaidhey.github.io/mailable/"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="docs/demo.png">
 <img src="docs/demo.gif" alt="Narrowing a campaign to healthcare. The number of people to email drops from 43 to 12, and opening two of the reasons shows who was left out.">
 </picture></a>
@@ -50,7 +50,7 @@ With 50,000 made-up CRM rows (12,500 companies), it built in under a second, ope
 ## Run it
 
 ```
-git clone https://github.com/snehow/mailable
+git clone https://github.com/snesaidhey/mailable
 cd mailable
 python3 build.py
 ```
@@ -75,4 +75,4 @@ node --test
 
 ---
 
-[![By Sneha, with AI](docs/sign.svg)](https://github.com/snehow)
+[![By Sneha, with AI](docs/sign.svg)](https://github.com/snesaidhey)
